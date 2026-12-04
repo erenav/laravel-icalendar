@@ -15,7 +15,7 @@ application's responsibility.
 
 ## Installation
 
-Requirements are PHP 8.3+ and Laravel 12.
+Requirements are PHP 8.3+ and Laravel 12 or 13.
 
 ```bash
 composer require erenav/laravel-icalendar

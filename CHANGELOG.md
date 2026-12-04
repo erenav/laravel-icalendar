@@ -6,6 +6,14 @@ on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and this project adh
 
 ## [Unreleased]
 
+## [0.6.0] - 2026-12-03
+
+### Added
+- Laravel 13 support. Laravel 12 remains supported until its security support ends on
+  2027-02-24.
+- CI now covers PHP 8.3, 8.4, and 8.5 against Laravel 12 and 13, plus a lowest-dependency
+  run for each Laravel major.
+
 ## [0.5.3] - 2026-11-20
 
 ### Fixed
@@ -103,7 +111,9 @@ on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and this project adh
 - `CalendarAttachment::for()` to attach a calendar to Mailables / notification mail messages.
 - `icalendar:validate` Artisan command.
 
-[Unreleased]: https://github.com/erenav/laravel-icalendar/compare/v0.5.2...HEAD
+[Unreleased]: https://github.com/erenav/laravel-icalendar/compare/v0.6.0...HEAD
+[0.6.0]: https://github.com/erenav/laravel-icalendar/compare/v0.5.3...v0.6.0
+[0.5.3]: https://github.com/erenav/laravel-icalendar/compare/v0.5.2...v0.5.3
 [0.5.2]: https://github.com/erenav/laravel-icalendar/compare/v0.5.1...v0.5.2
 [0.5.1]: https://github.com/erenav/laravel-icalendar/compare/v0.5.0...v0.5.1
 [0.5.0]: https://github.com/erenav/laravel-icalendar/compare/v0.4.0...v0.5.0
